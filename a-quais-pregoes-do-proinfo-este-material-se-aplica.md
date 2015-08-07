@@ -8,8 +8,8 @@ Os computadores do pregão FNDE **68/2009 (2º lote)**, que possuem um par de pl
 
 Não sabemos se este procedimento se aplica aos computadores do pregão FNDE **23/2012**, pois não temos informações sobre as suas especificações de *hardware* e não dispomos de equipamentos deste pregão para testes.
 
-[Próximo](Perfis-de-configuração-do-multiterminal)
+[Próximo](perfis-de-configuracao-do-multiterminal)
 
-[Anterior](A-quais-pregões-do-ProInfo-este-material-se-aplica%3F)
+[Anterior](introducao)
 
-[Índice](https://github.com/oiteam/proinfo-debian-config/wiki)
+[Índice](home)
