@@ -4,6 +4,6 @@ Com o lançamento da versão 8 - codinome [Jessie](https://www.debian.org/News/2
 
 Desde que as primeiras distribuições Linux com o systemd incluído começaram a ser lançadas, temos estudado a melhor forma de utilizá-las com os computadores multiterminais do ProInfo. Os primeiros frutos deste estudo foram os tutoriais de configuração do multiterminal para [Ubuntu 14.04 LTS](https://www.overleaf.com/read/btwzqzgxcgsh) e [openSUSE 13.2](https://www.overleaf.com/read/nrytsgpnzwcj). A partir da experiência adquirida com a elaboração destes tutoriais, trazemos agora uma nova abordagem para o Debian 8 "Jessie": um conjunto de scripts e arquivos de configuração genéricos que permitem uma pré-configuração automática do multiterminal.
 
-[Próximo](A-quais-pregões-do-ProInfo-este-material-se-aplica%3F)
+[Próximo](a-quais-pregoes-do-proinfo-este-material-se-aplica)
 
-[Índice](http://gitlab.se-pmmc.com.br/pte/proinfo-debian-config/wikis/home)
+[Índice](home)
