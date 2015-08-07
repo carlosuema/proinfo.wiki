@@ -36,18 +36,13 @@ Esta alternativa deve funcionar mesmo se o computador for desligado à força, m
 
 Para configurar o Linux Educacional para reiniciar automaticamente assim que as saídas de vídeo voltarem ao normal, precisamos criar e modificar alguns arquivos na partição desse sistema. Para o que segue, vamos assumir que esta partição esteja montada na pasta `/mnt/le` no Debian.
 
-* Crie um script chamado `/mnt/le/usr/local/sbin/auto-reboot.sh` com o seguinte conteúdo:
-```
-#!/bin/sh
-timeout=10 # Mude este valor de acordo com a sua preferência
-echo "Reiniciando em $timeout segundos..."
-sleep $timeout
-reboot
-```
+* Crie um script chamado `/mnt/le/usr/local/sbin/auto-reboot.sh` conforme [este exemplo](../snippets/2).
+
 * Execute o comando abaixo (como *root*) para tornar o script acima executável:
 ```
 chmod +x /mnt/le/usr/local/sbin/auto-reboot.sh
 ```
+
 * Acrescente a seguinte linha ao final do arquivo `/mnt/le/etc/kde4/kdm/Xsetup` (apenas no Linux Educacional 4.0) ou  `/mnt/le/etc/kde3/kdm/Xsetup` (apenas no Linux Educacional 3.0):
 ```
 xterm -e auto-reboot.sh
