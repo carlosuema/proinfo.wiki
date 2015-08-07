@@ -41,50 +41,71 @@ O valor de `<PERFIL>` varia de acordo com o perfil de configuração do multiter
 ## Sugestões de pacotes opcionais para serem instalados em um sistema mínimo
 
 * Instalação do gerenciador de pacotes em modo gráfico:
+
 ```
 apt install --no-install-recommends synaptic
 ```
+
 * Instalação do navegador web Iceweasel ESR (Firefox, rebatizado):
+
 ```
 apt install --no-install-recommends iceweasel iceweasel-l10n-pt-br flashplugin-nonfree icedtea-plugin
 ```
+
 * Instalação do navegador web Iceweasel mais recente (Firefox, rebatizado):
+
 ```
 cd proinfo-debian-config
 ./setup-iceweasel-release.sh
 apt install -t jessie-backports --no-install-recommends iceweasel iceweasel-l10n-pt-br flashplugin-nonfree icedtea-plugin
 ```
+
 * Instalação do navegador web Chromium (código-base do Google Chrome, incompatível com o plugin do Java):
+
 ```
 apt install --no-install-recommends chromium chromium-l10n pepperflashplugin-nonfree
 ```
+
 * Instalação mínima do LibreOffice, versão 4.3.3:
+
 ```
 apt install --no-install-recommends libreoffice-writer libreoffice-calc libreoffice-impress libreoffice-l10n-pt-br libreoffice-style-sifr libreoffice-gtk
 ```
+
 * Instalação mínima do LibreOffice,versão 4.4.4 ou posterior:
+
 ```
 apt install -t jessie-backports --no-install-recommends libreoffice-writer libreoffice-calc libreoffice-impress libreoffice-l10n-pt-br libreoffice-style-sifr libreoffice-gtk
 ```
+
 * Instalação do reprodutor multimídia VLC:
+
 ```
 apt install --no-install-recommends vlc
 ```
+
 * Instalação de codecs de vídeo extras para VLC:
+
 ```
 apt install --no-install-recommends libavcodec-extra gstreamer0.10-plugins-ugly gstreamer0.10-plugins-bad gstreamer0.10-fluendo-mp3 gstreamer0.10-pulseaudio libgstreamer-perl libgstreamer-interfaces-perl
 ```
+
 * Instalação do WINE (para executar programas compilados para Windows):
+
 ```
 dpkg --add-architecture i386
 apt update
 apt install wine winetricks
 ```
+
 * Instalação de fontes extras:
+
 ```
 apt install ttf-freefont ttf-mscorefonts-installer ttf-bitstream-vera ttf-dejavu ttf-liberation
 ```
+
 * Instalação de softwares educacionais diversos:
+
 ```
 apt install junior-education games-education education-misc education-mathematics education-logic-games education-language education-geography education-astronomy
 ```
