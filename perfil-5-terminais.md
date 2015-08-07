@@ -4,10 +4,10 @@ Neste perfil, cada uma das quatro portas USB traseiras estará associada a um te
 
 |Porta USB | Placa de vídeo | saída de vídeo|
 |:--------:|:--------------:|:-------------:|
-| USB1     | placa 0        | VGA           |
-| USB2     | placa 1        | LVDS          |
-| USB3     | placa 0        | LVDS          |
-| USB4     | placa 1        | VGA           |
+| USB1     | VIDEO1         | VGA           |
+| USB2     | VIDEO2         | LVDS          |
+| USB3     | VIDEO1         | LVDS          |
+| USB4     | VIDEO2         | VGA           |
 
 [Próximo](instalacao-do-debian-8)
 
