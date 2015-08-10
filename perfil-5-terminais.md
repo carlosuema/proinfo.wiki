@@ -9,6 +9,8 @@ Neste perfil, cada uma das quatro portas USB traseiras estará associada a um te
 | USB3     | VIDEO1         | LVDS          |
 | USB4     | VIDEO2         | VGA           |
 
+![5-terminais](imagens/5seats.jpg)
+
 [Próximo](instalacao-do-debian-8)
 
 [Anterior](perfis-3-terminais-2-hubs-e-3-terminais-3-hubs)
