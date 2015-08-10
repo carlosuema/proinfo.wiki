@@ -1,7 +1,7 @@
 # O *bug* da tela listrada
 
 Após instalar o Debian e reiniciar o computador, é possível que alguns dos seus computadores apresentem o seguinte problema:
-![bug-tela-listrada](../blob/master/doc/bug-tela-listrada.jpg)
+![bug-tela-listrada](imagens/bug-tela-listrada.jpg)
 
 Não sabemos se o problema está ligado a algum bug no driver de vídeo ou alguma inconsistência deste em relação ao hardware em particular da placa TN-502, mas sabemos que ele somente se manifesta quando o computador é desligado e ligado novamente. É possível contornar o problema iniciando o computador uma vez no Linux Educacional e depois reiniciando de volta para o Debian.
 
