@@ -1,7 +1,7 @@
 # Instalação normal X instalação mínima
 
 Os scripts de auto-configuração do multiterminal disponíveis neste repositório variam de acordo com o tipo de instalação escolhida para o Debian. Para entender a diferença, observe a figura abaixo:
-![debian-installer](../blob/master/doc/debian-installer-desktop.jpg)
+![debian-installer](imagens/debian-installer-desktop.jpg)
 
 ### Instalação normal
 
