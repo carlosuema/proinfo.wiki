@@ -1,16 +1,19 @@
 # Obtenção dos arquivos de auto-configuração dos multiterminais
 
 Uma vez instalado o Debian, o próximo passo é obter e executar os scripts de auto-configuração dos multiterminais. A maneira mais fácil de obtê-los pela Internet é a partir do programa `git`. Para instalá-lo, execute o comando abaixo como *root*:
+
 ```
 apt install git
 ```
 
 Em seguida, execute o comando abaixo para obter os arquivos de auto-configuração:
+
 ```
-git clone http://gitlab.se-pmmc.com.br/pte/proinfo-debian-config.git
+git clone http://gitlab.sme-mogidascruzes.sp.gov.br/pte/proinfo-debian-config.git
 ```
 
 Por fim, vá para a pasta recém-criada e execute os scripts que lá se encontram:
+
 ```
 cd proinfo-debian-config
 ./setup-<PERFIL>.sh
