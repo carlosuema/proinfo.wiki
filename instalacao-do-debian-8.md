@@ -24,17 +24,20 @@ Diferentemente do instalador do Ubuntu, por exemplo, o instalador do Debian perm
 
 No momento, sugerimos a seguinte tabela de partições para o disco rígido:
 
-* **sda1**
-  * Reduzir o tamanho para um valor apropriado (entre 6 e 10GB, dependendo da intenção de continuar usando o Linux Educacional)
+* **sda1** (primária)
+  * Reduzir o tamanho para um valor apropriado (entre 6 e 10 GB, dependendo da intenção de continuar usando o Linux Educacional)
   * Usar com o sistema de arquivos **ext4**
   * Não formatar
   * Montar em `/mnt/le` **[opcional]**
-* **sda2**
-  * Tamanho: 500MB
+* **sda2** (primária)
+  * Tamanho: 2 GB
+  * Usap como partição de troca (swap)
+* **sda3** (primária)
+  * Tamanho: 500 MB
   * Usar com o sistema de arquivos **ext2**
   * Formatar
   * Montar em `/boot`
-* **sda3**
+* **sda4** (primária) ou **sda5** (lógica)
   * Usar todo o espaço restante do disco
   * Usar com o sistema de arquivos **btrfs** ou **ext4**
   * Formatar
