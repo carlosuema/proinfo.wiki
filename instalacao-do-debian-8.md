@@ -44,6 +44,14 @@ No momento, sugerimos a seguinte tabela de partições para o disco rígido:
   * Formatar
   * Montar em `/`
 
+## Desinstalando o GRUB da partição do Linux Educacional
+
+Após a correta instalação do Debian lado a lado com o Linux Educacional, é recomendável desinstalar o gerenciador de boot (GRUB) deste último, para evitar conflitos com o do Debian (sobretudo se você costuma clonar computadores com o Clonezilla, por exemplo). Para fazer isto, inicialize o Debian e execute o seguite comando como *root*:
+
+```
+chroot /mnt/le apt-get purge grub-pc
+```
+
 [Próximo](instalacao-normal-x-instalacao-minima)
 
 [Anterior](perfil-5-terminais)
