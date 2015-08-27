@@ -36,6 +36,7 @@ No momento, sugerimos a seguinte tabela de partições para o disco rígido:
   * Tamanho: 500 MB
   * Usar com o sistema de arquivos **ext2**
   * Formatar
+  * Marcar como inicializável **[opcional]**
   * Montar em `/boot`
 * **sda4** (primária) ou **sda5** (lógica)
   * Usar todo o espaço restante do disco
